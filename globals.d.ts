@@ -1,7 +1,6 @@
 declare global {
-  var chrome: any;
-  var require: any;
-  var module: any;
+  var require: (id: string) => any;
+  var module: { exports: any };
   var mediaWebsites: string[] | undefined;
   var songWebsites: string[] | undefined;
   var gameWebsites: string[] | undefined;

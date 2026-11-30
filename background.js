@@ -38,8 +38,8 @@ function getWebsites(menuItemId) {
 
 function createContextMenus() {
 	if (
-		globalThis.chrome?.contextMenus?.removeAll &&
-		globalThis.chrome?.contextMenus?.create
+		typeof globalThis.chrome?.contextMenus?.removeAll === "function" &&
+		typeof globalThis.chrome?.contextMenus?.create === "function"
 	) {
 		globalThis.chrome.contextMenus.removeAll(() => {
 			chrome.contextMenus.create({
@@ -80,7 +80,7 @@ function handleContextMenuClick(info, _tab) {
 	const websites = getWebsites(info.menuItemId);
 
 	for (const website of websites) {
-		globalThis.chrome?.tabs?.create?.({
+		void globalThis.chrome?.tabs?.create?.({
 			url: website + encodeURIComponent(query),
 		});
 	}

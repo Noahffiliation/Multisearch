@@ -7,11 +7,17 @@
 		"test": "jest",
 		"test:coverage": "jest --coverage",
 		"lint": "eslint .",
+		"format": "prettier --write .",
+		"format-check": "prettier --check .",
 		"type-check": "tsc --noEmit"
+	},
+	"engines": {
+		"node": ">=24.0.0"
 	},
 	"author": "Noah Lindsey",
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
+		"@types/chrome": "^0.3.9",
 		"eslint": "^10.15.0",
 		"globals": "^17.14.0",
 		"jest": "^30.5.2",

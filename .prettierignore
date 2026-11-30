@@ -1,0 +1,7 @@
+node_modules
+coverage
+artifacts
+build
+.scannerwork
+package-lock.json
+multisearch-extension.zip
