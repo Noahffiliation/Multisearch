@@ -17,7 +17,7 @@
 	"author": "Noah Lindsey",
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"@types/chrome": "^0.3.9",
+		"@types/chrome": "^0.3.10",
 		"eslint": "^10.16.0",
 		"globals": "^17.15.0",
 		"jest": "^30.5.2",
