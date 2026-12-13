@@ -4,5 +4,13 @@
 .vscode
 .editorconfig
 .eslintrc.json
+node_modules
 coverage
 tests
+build
+artifacts
+.scannerwork
+.env
+.env.*
+workflow.sh
+multisearch-extension.zip
