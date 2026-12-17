@@ -7,6 +7,7 @@ workflow.sh
 artifacts/
 build/
 container-sbom.spdx.json
+container-sbom.syft.json
 trivy-results.sarif
 grype-results.*
 .scannerwork/
