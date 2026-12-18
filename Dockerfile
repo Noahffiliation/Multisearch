@@ -1,4 +1,4 @@
-FROM cgr.dev/chainguard/wolfi-base@sha256:349d1adbd25aa286f696c7b98fecf82e61949dffb6bc10f408958125ef678464 AS base
+FROM cgr.dev/chainguard/wolfi-base@sha256:a3d83c66a74e1b56efd55040a69a92e1f7b6d23176636e404379be291b7902f2 AS base
 
 RUN mkdir -p /rootfs/tmp /rootfs/var/lib/nginx/logs /rootfs/usr/share/nginx/html && \
     apk add --no-cache --initdb --no-scripts \
